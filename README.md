@@ -3,10 +3,10 @@
 ## Example
 ### Sender
 ´´´
-sudo ping -c1 -p 41542b2448454c4c4f 138.91.62.132
+sudo ping -c1 -p 41542b2448454c4c4f <IP>
 PATTERN: 0x41542b2448454c4c4f
-PING 138.91.62.132 (138.91.62.132) 56(84) bytes of data.
-64 bytes from 138.91.62.132: icmp_seq=1 ttl=49 time=19.7 ms
+PING <IP> (<IP>) 56(84) bytes of data.
+64 bytes from <IP>: icmp_seq=1 ttl=49 time=19.7 ms
 
 --- 138.91.62.132 ping statistics ---
 1 packets transmitted, 1 received, 0% packet loss, time 0ms
